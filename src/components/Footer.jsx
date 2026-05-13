@@ -31,7 +31,7 @@ export default function Footer() {
               ['/', 'Home'],
               ['/education', 'Education'],
               ['/starter-guide', 'Free Starter Guide'],
-              ['/toolkit', 'Paid Toolkit'],
+              ['/toolkit', 'Toolkit'],
               ['/trackers', 'Trackers'],
               ['/about', 'About'],
               ['/references', 'References'],

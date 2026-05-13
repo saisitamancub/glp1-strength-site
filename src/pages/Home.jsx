@@ -49,7 +49,7 @@ export default function Home() {
               Get the Free Starter Guide
             </Link>
             <Link to="/toolkit" className="btn-secondary text-base px-8 py-4 text-navy-800">
-              View the Toolkit
+              Preview Toolkit
             </Link>
           </div>
           <p className="mt-6 text-xs text-slate-400">
